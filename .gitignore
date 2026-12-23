@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local data and experiment files
+/data/
+/models/
+*predictions*.csv
+*.parquet
+*.tmp
+.conda/
+creditrisk/
