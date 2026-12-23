@@ -76,7 +76,7 @@ After selection, six-month XGBoost was refitted on all training rows. Test ROC-A
 
 The threshold missed 842 of 1,327 defaults. It was fixed for illustration without a lending cost model. Development results reuse folds for model selection and may be optimistic. Random masking cannot capture systematic missingness. A single historical sample and random split cannot establish future performance, subgroup fairness or suitability for lending decisions.
 
-## Reproduction
+## How you run this code and check results
 
 Run from the repository root with Python 3.12. For a fresh environment run `conda create -n creditrisk python=3.12` first.
 
